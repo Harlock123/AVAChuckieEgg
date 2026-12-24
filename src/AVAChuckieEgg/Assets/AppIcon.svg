@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVAChuckieEgg's icon: a big speckled egg resting on a red brick ledge, a yellow ladder climbing up beside it
+       and a little pile of grain, on a dusk-blue tile. The source of AppIcon.ico, AppIcon.png and AppIcon.icns: run
+       make-icons.sh after changing it. AppIcon-small.svg is the same picture with fewer, heavier shapes, for 24 px
+       and under. -->
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b4fa8"/>
+      <stop offset="1" stop-color="#0e1a44"/>
+    </linearGradient>
+    <radialGradient id="shell" cx="0.38" cy="0.32" r="0.75">
+      <stop offset="0" stop-color="#fffdf4"/>
+      <stop offset="0.6" stop-color="#f4e6c4"/>
+      <stop offset="1" stop-color="#cdb487"/>
+    </radialGradient>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#panel)"/>
+  <!-- the ladder -->
+  <g stroke="#08102a" stroke-width="4" stroke-linejoin="round">
+    <rect x="34" y="40" width="12" height="160" rx="3" fill="#ffd23a"/>
+    <rect x="78" y="40" width="12" height="160" rx="3" fill="#ffd23a"/>
+  </g>
+  <g fill="#ffd23a" stroke="#08102a" stroke-width="3">
+    <rect x="44" y="56" width="36" height="9"/>
+    <rect x="44" y="92" width="36" height="9"/>
+    <rect x="44" y="128" width="36" height="9"/>
+    <rect x="44" y="164" width="36" height="9"/>
+  </g>
+  <!-- the brick ledge, cut to the tile's rounded corners -->
+  <g clip-path="url(#tile)">
+  <rect x="4" y="196" width="248" height="56" fill="#c8452e" stroke="#08102a" stroke-width="4"/>
+  <g stroke="#7a2416" stroke-width="3">
+    <path d="M4 214 H252 M4 232 H252"/>
+    <path d="M60 198 V214 M110 198 V214 M160 198 V214 M210 198 V214"/>
+    <path d="M36 214 V232 M86 214 V232 M136 214 V232 M186 214 V232 M236 214 V232 M60 232 V250 M110 232 V250 M160 232 V250 M210 232 V250"/>
+  </g>
+  </g>
+  <!-- the grain -->
+  <path d="M188 196 Q206 170 224 196 Z" fill="#e8a83a" stroke="#08102a" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="#fff0b0"><circle cx="200" cy="188" r="2.5"/><circle cx="210" cy="182" r="2.5"/><circle cx="214" cy="191" r="2.5"/></g>
+  <!-- the egg -->
+  <ellipse cx="146" cy="203" rx="40" ry="7" fill="#7a2416" fill-opacity="0.55"/>
+  <path d="M146 58 C184 58 196 126 196 152 C196 184 174 202 146 202 C118 202 96 184 96 152 C96 126 108 58 146 58 Z" fill="url(#shell)" stroke="#08102a" stroke-width="5"/>
+  <g fill="#b0905c"><circle cx="164" cy="120" r="4"/><circle cx="176" cy="150" r="3"/><circle cx="132" cy="170" r="3.5"/><circle cx="160" cy="178" r="3"/></g>
+  <path d="M120 92 Q112 110 112 130" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-opacity="0.9"/>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#7ea0ff" stroke-opacity="0.6" stroke-width="5"/>
+</svg>
